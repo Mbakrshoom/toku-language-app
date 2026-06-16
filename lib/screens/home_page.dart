@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:toku/Components/category_item.dart';
+import 'package:toku/screens/colorsPage.dart';
 import 'package:toku/screens/family_member.dart';
 import 'package:toku/screens/numberspage.dart';
 
@@ -36,8 +37,20 @@ class Homepage extends StatelessWidget {
             text: "Family Members",
             color: const Color(0xFF4CAF50),
           ),
-          Category(text: "Colors", color: const Color(0xFF2196F3)),
-          Category(text: "Phrases", color: const Color(0xFF9C27B0)),
+          Category(
+            text: "Colors",
+            color: const Color(0xFF2196F3),
+            onTap: () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) {
+                return const ColorsPage();
+              }),
+            ),
+          ),
+          Category(
+            text: "Phrases",
+            color: const Color(0xFF9C27B0),
+          ),
         ],
       ),
     );

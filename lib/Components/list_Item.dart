@@ -3,7 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:toku/models/Item.dart';
 
 class Item extends StatelessWidget {
-  const Item({Key? key, required this.item, required this.color}) : super(key: key);
+  const Item({Key? key, required this.item, required this.color})
+      : super(key: key);
   final ItemModel item;
   final Color color;
 
@@ -14,7 +15,9 @@ class Item extends StatelessWidget {
       height: 100,
       child: Row(
         children: [
-          Container(color: Colors.white, child: Image.asset(item.image)),
+          Container(
+              color: const Color.fromARGB(255, 163, 154, 154),
+              child: Image.asset(item.image)),
           Padding(
             padding: const EdgeInsets.only(left: 20),
             child: Column(
