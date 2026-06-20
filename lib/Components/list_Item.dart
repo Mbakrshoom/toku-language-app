@@ -17,7 +17,7 @@ class Item extends StatelessWidget {
         children: [
           Container(
               color: const Color.fromARGB(255, 163, 154, 154),
-              child: Image.asset(item.image)),
+              child: Image.asset(item.image!)),
           Padding(
             padding: const EdgeInsets.only(left: 20),
             child: Column(
@@ -40,15 +40,16 @@ class Item extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(right: 10.0),
             child: IconButton(
-                onPressed: () {
-                  final player = AudioPlayer();
-                  player.play(AssetSource(item.sound));
-                },
-                icon: const Icon(
-                  Icons.play_arrow,
-                  color: Colors.white,
-                  size: 35,
-                )),
+              onPressed: () {
+                final player = AudioPlayer();
+                player.play(AssetSource(item.sound));
+              },
+              icon: const Icon(
+                Icons.play_arrow,
+                color: Colors.white,
+                size: 35,
+              ),
+            ),
           ),
         ],
       ),
