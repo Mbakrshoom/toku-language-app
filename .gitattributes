@@ -1,9 +1,7 @@
-```text
-# إخبار جيت هب بتجاهل ملفات المنصات الأخرى في حساب نسب اللغات
-android/* linguist-documentation
-ios/* linguist-documentation
-windows/* linguist-documentation
-macOS/* linguist-documentation
-linux/* linguist-documentation
-web/* linguist-documentation
-build/* linguist-documentation
+# إخبار قيت هب بتجاهل ملفات المنصات وعدم احتسابها في لغة المشروع
+windows/** linguist-documentation
+linux/** linguist-documentation
+macos/** linguist-documentation
+android/** linguist-documentation
+ios/** linguist-documentation
+web/** linguist-documentation
